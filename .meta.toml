@@ -28,7 +28,7 @@ test_environment_variables = """
     # Playwright (rfbrowser init) does not know ubuntu-latest 26.04 yet
     PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=ubuntu24.04-x64
 """
-test_matrix = {"6.2" = ["*"]}
+test_matrix = {"6.2" = ["3.14", "3.13", "3.12", "3.11"]}
 test_deps_additional = """
 collective.fingerpointing @ file://{toxinidir}/sources/collective.fingerpointing
     collective.js.tooltipster @ file://{toxinidir}/sources/collective.js.tooltipster
