@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Organization view (basefields, sub-organizations).
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactcore.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Directory, organizations and contacts (held positions) creation, parent address.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactcore.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers
